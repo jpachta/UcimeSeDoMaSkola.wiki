@@ -40,17 +40,17 @@ Rozšíření vylepší webovou stránku [Informace pro třídy](http://www.mask
 ## Instalace
 Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z důvodu omezeného dosahu tohoto rozšíření  "Due to the limited/non-public audience of this add-on". Proto byl zvolen druhý zůsob "self-distribution", kdy je rozšíření certifikováno a šířeno vlastními silami.
 
-Vlastní instalace:
-1. Instalace se spustí kliknutím na soubor UcimeSeDoMaSkola.xpi
-2. Firefox spustí instalační proces
-3. a je to
-
-Odinstalace:
-1. otevřete Správce rozšíření (Add-ons Manager)
-2. klikněte na Rozšíření (Extensions)
-3. klikněte na menu "..." tři tečky
-4. zvolte "Odstranit" (Remove)
-5. potvrďte "Odstranit" (Remove)
+* Firefox 
+  * Instalace:
+    1. Instalace se spustí kliknutím na soubor [UcimeSeDoMaSkola.xpi](https://github.com/jpachta/UcimeSeDoMaSkola/raw/master/build/ucimesedomaskola-1.4.5-fx.xpi)
+    2. Firefox spustí instalační proces
+    3. a je to
+  * Odinstalace:
+    1. otevřete Správce rozšíření (Add-ons Manager)
+    2. klikněte na Rozšíření (Extensions)
+    3. klikněte na menu "..." tři tečky
+    4. zvolte "Odstranit" (Remove)
+    5. potvrďte "Odstranit" (Remove)
 
 ## Oprávnění a práce s daty
 Rozšíření pracuje pouze s webovou stránkou s domácími úkoly (http://www.maskola.cz/cz-informace-pro-tridy) 
