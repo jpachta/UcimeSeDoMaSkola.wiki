@@ -1,5 +1,5 @@
-# Vítejte na Učíme Se DoMa Skola wiki!
-Ano, učíme se do ma, ale také do maskola ;)
+# Vítejte na UčímeSeDoMaŠkola wiki!
+Ano, učíme se doma, ale také do maškola ;)
 
 ## Popis
 Tento addon přidá na stránku s domácími úkoly (http://www.maskola.cz/cz-informace-pro-tridy) možnost zvýraznit si oblíbené třídy a označování hotových domácích úkolů s jejich barevným zvýrazněním.
