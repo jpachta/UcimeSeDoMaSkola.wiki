@@ -34,6 +34,8 @@ Toolbar:
 * ikona "Obnovit všechny trvale smazat úkoly" obnoví smazané úkoly ve všech třídách
 * ikona "Resetovat třídy a úkoly do výchozího nastavení" smaže veškerá data v souvislosti s tímto rozšíření, tzv. reset
 
+![UcimeSeDoMaSkola.gif](https://raw.githubusercontent.com/jpachta/UcimeSeDoMaSkola/master/images/UcimeSeDoMaSkola.gif)
+
 ## Instalace
 Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z důvodu omezeného dosahu tohoto rozšíření  "Due to the limited/non-public audience of this add-on". Proto byl zvolen druhý zůsob "self-distribution", kdy je rozšíření certifikováno a šířeno vlastními silami.
 
