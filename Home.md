@@ -7,7 +7,7 @@ Addon nemá žádné nastavení.
 Addon neodesílá žádná data o splněných úkolech ani učitelům, ani nikam jinam. Označené třídy/úkoly jsou uloženy v lokálním úložišti pro použití při dalaší návštěvě webové stránky.
 
 ## Proč rozšíření
-V roce 2020 nás od 11. března byly zavřené školy, tj.zasáhlo mimořádné opatření viz. [[1]](http://mzcr.cz/dokumenty/mimoradna-opatreni-ministerstva-zdravotnictvi-zakazuji-konani-hromadnych-akci-na_18698_1.html) [[2]](http://mzcr.cz/Soubor.ashx?souborID=40549&typ=application/pdf&nazev=Mimo%C5%99%C3%A1dn%C3%A9%20opat%C5%99en%C3%AD%20-%20uzav%C5%99en%C3%AD%20z%C3%A1kladn%C3%ADch,%20st%C5%99edn%C3%ADch%20a%20vysok%C3%BDch%20%C5%A1kol%20od%2011.%203.%202020.pdf), a tak se výuka přesunula ze škol do domácností. 
+V roce 2020 nás od 11. března do ??? školy zasáhlo mimořádné opatření viz. [[1]](http://mzcr.cz/dokumenty/mimoradna-opatreni-ministerstva-zdravotnictvi-zakazuji-konani-hromadnych-akci-na_18698_1.html) [[2]](http://mzcr.cz/Soubor.ashx?souborID=40549&typ=application/pdf&nazev=Mimo%C5%99%C3%A1dn%C3%A9%20opat%C5%99en%C3%AD%20-%20uzav%C5%99en%C3%AD%20z%C3%A1kladn%C3%ADch,%20st%C5%99edn%C3%ADch%20a%20vysok%C3%BDch%20%C5%A1kol%20od%2011.%203.%202020.pdf), tj. byly zavřené školy, a tak se výuka přesunula ze škol do domácností. 
 
 Naše Masarykova základní škola a Mateřská škola Brno [maskola.cz](http://www.maskola.cz/) začala intenzivně používat metody výuky na dálku různými kanály, jako jsou hromadný email, youtube.com, telekonference.cz, zoom.com.
 Zejména však prostřednictvím vlastních webových stránek, kde pedagogický sbor průběžně zveřejňoval informace pro žáky a rodiče pro jednotlivé třídy.
@@ -19,20 +19,21 @@ A v tom mě to napadlo. Udělám si rozšíření do webového prohlížeče. V�
 
 ## Co to umí
 Rozšíření vylepší webovou stránku [Informace pro třídy](http://www.maskola.cz/cz-informace-pro-tridy) následujícím způsobem:
-Třídy:
-* zobrazí oba stupně tříd v jdenom sloupci
-* třídy lze nastavit jako oblíbené se zvýrazněním
-* lze skrýt všechny ostatní třídy, které nejsou označey jako oblíbené
-Úkoly:
-* do nadpisu úkolu jsou vloženy ikony pro práci s úkloy
-* označit jako hotové - úkol je podbarven zeleně a tělo úkolu je skryto, tj. zůstane vidět jen nadpis
-* zvýraznit důležitý úkol - nadpis úkolu je podbarven
-* trvale smazat úkol - úkol je odstraněn ze seznamu úkolu
-Toolbar:
-* UcimeSeDoMaSkola toolbar s ikonami se zobrazí nad seznamem tříd
-* ikona "Skrýt všechny neoznačené třídy" skryje/zobrazí neoznačené třídy
-* ikona "Obnovit všechny trvale smazat úkoly" obnoví smazané úkoly ve všech třídách
-* ikona "Resetovat třídy a úkoly do výchozího nastavení" smaže veškerá data v souvislosti s tímto rozšíření, tzv. reset
+
+* Třídy:
+  * zobrazí oba stupně tříd v jdenom sloupci
+  * třídy lze nastavit jako oblíbené se zvýrazněním
+  * lze skrýt všechny ostatní třídy, které nejsou označey jako oblíbené
+* Úkoly:
+  * do nadpisu úkolu jsou vloženy ikony pro práci s úkloy
+  * označit jako hotové - úkol je podbarven zeleně a tělo úkolu je skryto, tj. zůstane vidět jen nadpis
+  * zvýraznit důležitý úkol - nadpis úkolu je podbarven
+  * trvale smazat úkol - úkol je odstraněn ze seznamu úkolu
+* Toolbar:
+  * UcimeSeDoMaSkola toolbar s ikonami se zobrazí nad seznamem tříd
+  * ikona "Skrýt všechny neoznačené třídy" skryje/zobrazí neoznačené třídy
+  * ikona "Obnovit všechny trvale smazat úkoly" obnoví smazané úkoly ve všech třídách
+  * ikona "Resetovat třídy a úkoly do výchozího nastavení" smaže veškerá data v souvislosti s tímto rozšíření, tzv. reset
 
 ![UcimeSeDoMaSkola.gif](https://raw.githubusercontent.com/jpachta/UcimeSeDoMaSkola/master/images/UcimeSeDoMaSkola.gif)
 
