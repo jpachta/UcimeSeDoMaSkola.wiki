@@ -12,9 +12,11 @@ V roce 2020 nás od 11. března do ??? školy zasáhlo mimořádné opatření v
 Naše Masarykova základní škola a Mateřská škola Brno [maskola.cz](http://www.maskola.cz/) začala intenzivně používat metody výuky na dálku různými kanály, jako jsou hromadný email, youtube.com, telekonference.cz, zoom.com.
 Zejména však prostřednictvím vlastních webových stránek, kde pedagogický sbor průběžně zveřejňoval informace pro žáky a rodiče pro jednotlivé třídy.
 
-Jak čas běžel, informací a úklů přibývalo, někdy ráno, někdy večer, jindy nahodile, až jsem se v tom začal ztrácet. Doma se válely vytištěné listy s vybranými úkoly, ve kterých jsme si splněné úkoly odškrtávali. Pak nastalo martýrium, jak zjistit na webu co už máme hotovo, co zbývá a hlavně co jsou nové úkoly. Navíc děti jsou každé v jiné třídě navíc i na různém stupni. Znamená to spoustu klikání a hledání..
+Jak čas běžel, informací a úklů přibývalo, někdy ráno, někdy večer, jindy nahodile, až jsem se v tom začal ztrácet. Doma se válely vytištěné listy s vybranými úkoly, ve kterých jsme si splněné úkoly odškrtávali. Pak nastalo martýrium, jak zjistit na webu co už máme hotovo, co zbývá a hlavně co jsou nové úkoly. Navíc děti jsou každé v jiné třídě i na různém stupni. Znamená to spoustu klikání a hledání..
 
-A v tom mě to napadlo. Udělám si rozšíření do webového prohlížeče. Všechno je jednou poprvé.
+A v tom mě to napadlo: udělám si rozšíření do webového prohlížeče, které <strike>mi to usnadní</strike> usnadní nejenom mně. V úterý 14.4.2020 byl uveřejněn odkaz na toto rozšíření v aktualitách na hlavní stránce [maskola.cz](http://www.maskola.cz/). 
+Všechno je jednou poprvé.
+
 
 
 ## Co to umí
@@ -37,6 +39,7 @@ Rozšíření vylepší webovou stránku [Informace pro třídy](http://www.mask
 
 ![UcimeSeDoMaSkola.gif](https://raw.githubusercontent.com/jpachta/UcimeSeDoMaSkola/master/media/images/UcimeSeDoMaSkola.gif)
 
+
 ## Instalace
 Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z důvodu omezeného dosahu tohoto rozšíření  "Due to the limited/non-public audience of this add-on". Proto byl zvolen druhý zůsob "self-distribution", kdy je rozšíření certifikováno a šířeno vlastními silami.
 
@@ -57,4 +60,10 @@ Rozšíření pracuje pouze s webovou stránkou s domácími úkoly (http://www.
 Rozšíření nemá žádné uživatelské nastavení.
 Rozšíření neodesílá žádná data o splněných úkolech ani učitelům, ani nikam jinam. 
 Veškerá konfigurace je uložena v lokálním úložišti webového prohlížeče pro použití při dalaší návštěvě webové stránky.
+
+## Název a ikona
+Názvem rozšíření je slovní hříčka s odkazem na domácí samostudium a zkrácený název školy.
+Ikona je pozměněné logo školy z maskola.cz doplněné o zelenou štříšku symbolizující domov i školu zároveň.
+Logo školy je použito s laskavým svolením pana ředitele školy.
+
 
