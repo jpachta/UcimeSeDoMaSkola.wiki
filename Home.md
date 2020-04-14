@@ -42,7 +42,7 @@ Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z
 
 * Firefox 
   * Instalace:
-    1. Instalace se spustí kliknutím na soubor [UcimeSeDoMaSkola.xpi](https://github.com/jpachta/UcimeSeDoMaSkola/raw/master/build/ucimesedomaskola-1.4.5-fx.xpi)
+    1. Instalace se spustí kliknutím na soubor [UcimeSeDoMaSkola.xpi](https://github.com/jpachta/UcimeSeDoMaSkola/raw/master/build/ucimesedomaskola-2.0-fx.xpi)
     2. Firefox spustí instalační proces
     3. Pokud se instalační proces nespustí, tak lze soubor uložit na disk a poté jej přetáhnout na okno Firefoxu.
   * Odinstalace:
