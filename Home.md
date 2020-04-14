@@ -43,6 +43,9 @@ Rozšíření vylepší webovou stránku [Informace pro třídy](http://www.mask
 ## Instalace
 Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z důvodu omezeného dosahu tohoto rozšíření  "Due to the limited/non-public audience of this add-on". Proto byl zvolen druhý zůsob "self-distribution", kdy je rozšíření certifikováno a šířeno vlastními silami.
 
+* Chrome
+  * Instalace:
+    * Addon je k dispozici v [Chrome web store](https://chrome.google.com/webstore/detail/ucime-se-do-maskola/fnlmjkcmkpagckpcdnhbpnkblfknimhk)
 * Firefox 
   * Instalace:
     1. Instalace se spustí kliknutím na soubor [UcimeSeDoMaSkola.xpi](https://github.com/jpachta/UcimeSeDoMaSkola/raw/master/bin/2.x/ucimesedomaskola-2.0-fx.xpi)
