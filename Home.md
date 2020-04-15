@@ -46,6 +46,14 @@ Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z
 * Chrome
   * Instalace:
     * Addon je k dispozici v [Chrome web store](https://chrome.google.com/webstore/detail/ucime-se-do-maskola/fnlmjkcmkpagckpcdnhbpnkblfknimhk)
+* Opera
+  * Instalace:
+    * Opera umí používat add-ony Chromu pomocí rozšíření "Install Chrome Extensions"
+    * Nejprve nainstalujte rozšíření: [Install Chrome Extensions](https://addons.opera.com/cs/extensions/details/install-chrome-extensions/)
+    * Poté nainstalujte rozšíření [UcimeSeDoMaSkola](https://chrome.google.com/webstore/detail/ucime-se-do-maskola/fnlmjkcmkpagckpcdnhbpnkblfknimhk)
+    * Dokončete instalaci v přehledu rozšíření tlačítkem [Install] Menu > Extensions > Extensions Ctrl+Shift+E
+
+
 * Firefox 
   * Instalace:
     1. Instalace se spustí kliknutím na soubor [UcimeSeDoMaSkola.xpi](https://github.com/jpachta/UcimeSeDoMaSkola/raw/master/bin/2.x/ucimesedomaskola-2.0-fx.xpi)
