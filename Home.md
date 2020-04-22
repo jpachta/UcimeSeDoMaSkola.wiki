@@ -31,6 +31,7 @@ Rozšíření vylepší webovou stránku [Informace pro třídy](http://www.mask
   * označit jako hotové - úkol je podbarven zeleně a tělo úkolu je skryto, tj. zůstane vidět jen nadpis
   * zvýraznit důležitý úkol - nadpis úkolu je podbarven
   * trvale smazat úkol - úkol je odstraněn ze seznamu úkolu
+  * skrývat úkoly nezávisle na označení hotové (od verze 2.3)
 * Toolbar:
   * UcimeSeDoMaSkola toolbar s ikonami se zobrazí nad seznamem tříd
   * ikona "Skrýt všechny neoznačené třídy" skryje/zobrazí neoznačené třídy
@@ -46,17 +47,28 @@ Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z
 * Chrome
   * Instalace:
     * Addon je k dispozici v [Chrome web store](https://chrome.google.com/webstore/detail/ucime-se-do-maskola/fnlmjkcmkpagckpcdnhbpnkblfknimhk)
+  * Odinstalace:
+    * Menu (...) > More tools > Extensions
+    * UcimeSeDoMaSkola
+    * [Remove]
+
+
 * Opera
   * Instalace:
     * Opera umí používat add-ony Chromu pomocí rozšíření "Install Chrome Extensions"
     * Nejprve nainstalujte rozšíření: [Install Chrome Extensions](https://addons.opera.com/cs/extensions/details/install-chrome-extensions/)
     * Poté nainstalujte rozšíření [UcimeSeDoMaSkola](https://chrome.google.com/webstore/detail/ucime-se-do-maskola/fnlmjkcmkpagckpcdnhbpnkblfknimhk)
     * Dokončete instalaci v přehledu rozšíření tlačítkem [Install] Menu > Extensions > Extensions Ctrl+Shift+E
+  * Odinstalace:
+    * Ctrl+Shift+E  nebo Menu > Extensions > Extensions
+    * UcimeSeDoMaSkola
+    * Klikněte na křížek v pravém horním rohu rámečku rozšíření [x]
+
 
 
 * Firefox 
   * Instalace:
-    1. Instalace se spustí kliknutím na soubor [UcimeSeDoMaSkola.xpi](https://github.com/jpachta/UcimeSeDoMaSkola/raw/master/bin/2.x/ucimesedomaskola-2.0-fx.xpi)
+    1. Instalace se spustí kliknutím na soubor [UcimeSeDoMaSkola.xpi](https://github.com/jpachta/UcimeSeDoMaSkola/raw/master/bin/2.x/ucimesedomaskola-2.3-fx.xpi)
     2. Firefox spustí instalační proces
     3. Pokud se instalační proces nespustí, tak lze soubor uložit na disk a poté jej přetáhnout na okno Firefoxu.
   * Odinstalace:
