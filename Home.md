@@ -42,7 +42,7 @@ Rozšíření vylepší webovou stránku [Informace pro třídy](http://www.mask
 
 
 ## Instalace
-Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z důvodu omezeného dosahu tohoto rozšíření  "Due to the limited/non-public audience of this add-on". Proto byl zvolen druhý zůsob "self-distribution", kdy je rozšíření certifikováno a šířeno vlastními silami.
+Jednoduchý návod pro snadnou instalaci bez hledání:
 
 * Chrome
   * Instalace:
@@ -67,6 +67,7 @@ Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z
 
 
 * Firefox 
+  * Tento addon se nepodařilo zalistovat do seznamu oficiálních Firefox Add-ons z důvodu omezeného dosahu tohoto rozšíření  "Due to the limited/non-public audience of this add-on". Proto byl zvolen druhý zůsob "self-distribution", kdy je rozšíření certifikováno a šířeno vlastními silami a instalace probíhá "ručně". Aktualizace jsou již prováděny plně automaticky.
   * Instalace:
     1. Instalace se spustí kliknutím na soubor [UcimeSeDoMaSkola.xpi](https://github.com/jpachta/UcimeSeDoMaSkola/raw/master/bin/2.x/ucimesedomaskola-2.3-fx.xpi)
     2. Firefox spustí instalační proces
