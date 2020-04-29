@@ -40,6 +40,11 @@ Rozšíření vylepší webovou stránku [Informace pro třídy](http://www.mask
 
 ![UcimeSeDoMaSkola.gif](https://raw.githubusercontent.com/jpachta/UcimeSeDoMaSkola/master/media/images/UcimeSeDoMaSkola.gif)
 
+Rozšíření zobrazí vlastní ikonku v panelu webového prohlížeče. Po kliknutí na ikonu se zobrazí menu s možnostmi otevření webové stránky školy / stránky s informacemi pro třídy / domovskou stránku na github.com.
+Pokud Vám není ikonka na toolbaru vhod, lze ji jednoduše skrýt: pravým kliknutím na ikonu zvolte "Odstranit z toolbaru" (Remove from toolbar).
+
+![UcimeSeDoMaSkola.png](https://raw.githubusercontent.com/jpachta/UcimeSeDoMaSkola/master/media/images/UcimeSeDoMaSkola_popup.png)
+
 
 ## Instalace
 Jednoduchý návod pro snadnou instalaci bez hledání:
